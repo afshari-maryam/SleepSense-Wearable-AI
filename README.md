@@ -1,4 +1,7 @@
 # SleepSense · Sleep staging from smartwatch data
+[![SleepSense Animated Demo](assets/SleepSense_preview.gif)](assets/SleepSense_5_Stages.mp4)
+
+🎧 [Watch the full demo with sound](assets/SleepSense_5_Stages.mp4)
 
 **Can wrist movement improve sleep stage classification beyond heart rate alone for a new person?**
 
